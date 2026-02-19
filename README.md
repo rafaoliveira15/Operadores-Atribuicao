@@ -150,5 +150,5 @@ Este projeto foi desenvolvido para:
 
 **Rafaela Oliveira** 💙 
 
-Projeto com fins educacionais.
+Estudante de Desenvolvimento de Sistemas
 
